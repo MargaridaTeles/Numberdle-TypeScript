@@ -1,0 +1,141 @@
+body
+{
+    background-color: #121213;
+    color: white;
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1
+{
+    margin-top: 30px;
+}
+
+#board
+{
+    display: grid;
+
+    grid-template-columns: repeat(4, 60px);
+    grid-template-rows: repeat(6, 70px);
+
+    
+    column-gap: 15px;
+    row-gap: 6px;
+
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.tile
+{
+    width: 70px;
+    height: 70px;
+
+    border: 2px solid #3a3a3c;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 2rem;
+    font-weight: bold;
+
+    text-transform: uppercase;
+}
+
+.correct
+{
+    background-color: #538d4e;
+    border-color: #538d4e;
+}
+
+.present
+{
+    background-color: #b59f3b;
+    border-color: #b59f3b;
+}
+
+.absent
+{
+    background-color: #3a3a3c;
+    border-color: #3a3a3c;
+}
+
+#guessInput
+{
+    width: 120px;
+
+    padding: 10px;
+
+    font-size: 1.2rem;
+    text-align: center;
+
+    margin-bottom: 10px;
+
+    background-color: #121213;
+    color: white;
+
+    border: 2px solid #3a3a3c;
+}
+
+
+#guessButton
+{
+    padding: 10px 20px;
+
+    font-size: 1rem;
+
+    background-color: #818384;
+    color: white;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+#guessButton:hover
+{
+    background-color: #9a9a9c;
+}
+
+#result
+{
+    margin-top: 15px;
+    min-height: 20px;
+}
+
+.back-button
+{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    padding: 10px 20px;
+
+    border-radius: 50px;
+
+    background: #538d4e;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.back-button:hover
+{
+    background: #6aaa64;
+
+    transform: scale(1.05);
+}
